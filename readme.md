@@ -10,6 +10,16 @@ byte[] pack = Yaz0.Decompress(original);
 byte[] packed = Yaz0.Compress(pack, alignment: Yaz0.GetAlignment(original));
 ```
 
+## Matching the shipped bytes
+
+`CompressNintendo` reproduces the compressors behind Breath of the Wild's files, on Wii U and Switch. There are two:
+`NintendoEncoder.Exhaustive` for `.smubin`, `.sblwp` and `.sbfttf`, and `NintendoEncoder.Lazy` (the default) for
+everything else. Pass the original's alignment.
+
+```bash
+dotnet run -c Release --project tests/Yaz0Sharp.Verify -- <romfs> nintendo
+```
+
 ## Build
 
 ```bash

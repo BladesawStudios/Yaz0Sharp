@@ -2,7 +2,7 @@ using System.Buffers.Binary;
 
 namespace Yaz0Sharp;
 
-public static class Yaz0
+public static partial class Yaz0
 {
     public const int DefaultLevel = 7;
 
